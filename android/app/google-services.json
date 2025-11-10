@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904387186383",
+    "project_id": "chatmvvm-89bf4",
+    "storage_bucket": "chatmvvm-89bf4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904387186383:android:cbe9f0f0720a0e4337b1ba",
+        "android_client_info": {
+          "package_name": "com.example.chatappmvvm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD07QS1tZB9AZXSqFHXOlCuX4kHgfd41V8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
