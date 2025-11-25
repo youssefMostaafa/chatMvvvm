@@ -1,4 +1,4 @@
-import 'package:chatappmvvm/database/model_user.dart';
+import 'package:chatappmvvm/model/model_user.dart';
 import 'package:chatappmvvm/home_screen/home_screen.dart';
 import 'package:chatappmvvm/provider/user_provider.dart';
 import 'package:chatappmvvm/register/register_navigator.dart';

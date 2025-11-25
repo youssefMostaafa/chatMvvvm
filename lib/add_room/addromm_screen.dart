@@ -78,7 +78,9 @@ var catagoryList=Catagoryy.getCatagoryy();
                    SizedBox(
                      height: 15,
                    ),
-                   DropdownButton<Catagoryy>( isExpanded: true,value: selectedItem,items: catagoryList.map((catagory)=>
+                   DropdownButton<Catagoryy>(
+                       isExpanded: true,value: selectedItem,
+                       items: catagoryList.map((catagory)=>
                    DropdownMenuItem<Catagoryy>(value: catagory,child: Row(
                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                      children: [ Text(catagory.titel??''),
@@ -123,7 +125,8 @@ ElevatedButton(onPressed: (){
 
   void createRoom() {
    if(formKey.currentState?.validate()==true){
-     addRoomViewModel.addRoom(selectedItem.idCatagoy??"", desController.text, nameController.text);
+     addRoomViewModel.addRoom(selectedItem.idCatagoy??"", desController.text,
+         nameController.text,);
    }
   }
 

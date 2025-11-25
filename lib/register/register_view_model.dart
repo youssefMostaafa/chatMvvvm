@@ -1,5 +1,5 @@
 import 'package:chatappmvvm/database/data_base.dart';
-import 'package:chatappmvvm/database/model_user.dart';
+import 'package:chatappmvvm/model/model_user.dart';
 import 'package:chatappmvvm/register/register_navigator.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';

@@ -1,4 +1,4 @@
- import 'package:chatappmvvm/database/model_user.dart';
+ import 'package:chatappmvvm/model/model_user.dart';
 
 abstract class RegisterNavigator {
   void showLoading();

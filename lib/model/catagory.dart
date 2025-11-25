@@ -13,7 +13,7 @@ class Catagoryy {
   Catagoryy.idCatagory(this.idCatagoy){
     if (idCatagoy == sportId) {
       titel = 'Sport';
-      image = 'assets/images/sports.png';
+      image = 'assets/images/sport.png';
     }
     else if (idCatagoy == musicId) {
       titel = 'Music';

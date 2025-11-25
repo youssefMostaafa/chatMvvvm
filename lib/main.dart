@@ -4,6 +4,7 @@ import 'package:chatappmvvm/register/register_screen.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'chat/chatScreen.dart';
 import 'firebase_options.dart';
 import 'home_screen/home_screen.dart';
 import 'login/login_screen.dart';
@@ -26,13 +27,14 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     var userProvider=Provider.of<UserProvider>(context);
     return MaterialApp(
-      initialRoute: HomeScreen.routeName, //userProvider.firebaseUser==null?
-     // LoginScreen.routeName:HomeScreen.routeName,
+      initialRoute:  userProvider.user==null?
+      LoginScreen.routeName:HomeScreen.routeName,
       routes: {
         RegisterScreen.routeName:(context)=>RegisterScreen(),
         LoginScreen.routeName:(context)=>LoginScreen(),
         HomeScreen.routeName:(context)=>HomeScreen(),
-        AddRoom.routeName:(context)=>AddRoom()
+        AddRoom.routeName:(context)=>AddRoom(),
+        ChatScreen.routeName:(context)=>ChatScreen()
       },
     );
   }

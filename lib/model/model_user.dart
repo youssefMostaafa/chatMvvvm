@@ -1,7 +1,7 @@
 class MyUser {
   static String collectionName='users';
-  String? id;
-  String? name;
+  String id;
+  String name;
   String? email;
   MyUser({required this.email, required this.name, required this.id});
 
